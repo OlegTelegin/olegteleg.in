@@ -33,7 +33,10 @@ jobs:
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
-          source: ./
+          # MAINTENANCE MODE: only the "Work in progress" page in ./maintenance
+          # is published. To bring the full site back online, change this
+          # back to `source: ./`.
+          source: ./maintenance
           destination: ./_site
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3

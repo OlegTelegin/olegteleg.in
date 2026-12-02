@@ -142,6 +142,7 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - maintenance
   - node_modules
   - package.json
   - tmp
